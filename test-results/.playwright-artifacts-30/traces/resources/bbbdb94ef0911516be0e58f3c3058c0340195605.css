@@ -1,0 +1,325 @@
+body {
+    font-family: 'Mulish', sans-serif !important;
+    background-color: #fff;
+}
+
+p {
+    color: #b3b3b3;
+    font-weight: 300;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Mulish', sans-serif !important;
+}
+
+a {
+    -webkit-transition: .3s all ease;
+    -o-transition: .3s all ease;
+    transition: .3s all ease;
+}
+
+    a:hover {
+        text-decoration: none !important;
+    }
+
+.content {
+    padding: 7rem 0;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+.half, .half .container > .row {
+
+}
+
+@media (max-width: 991.98px) {
+    .half .bg {
+        height: 200px;
+    }
+}
+
+.half .contents {
+    background: #fff;
+}
+.half .contents{
+    width: 56%;
+}
+.half .bg {
+    width: 44%;
+}
+
+@media (max-width: 1199.98px) {
+    .half .contents, .half .bg {
+        width: 100%;
+    }
+}
+
+.half .contents .form-control, .half .bg .form-control {
+    border: none;
+    -webkit-box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    height: 54px;
+    background: #fff;
+}
+
+    .half .contents .form-control:active, .half .contents .form-control:focus, .half .bg .form-control:active, .half .bg .form-control:focus {
+        outline: none;
+        -webkit-box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+        box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.1);
+    }
+    
+
+.half .centered-image {
+    height: 95.5vh;
+    width: 100%; 
+}
+.half .centered-image .background-img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: left center;
+    border-radius: 32px;
+}
+
+.half .centered-text {
+    margin-top: -10px;
+    font-size: 25px;
+    font-weight: 700;
+    color: #fff;
+}
+
+.half .bottom-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50%;
+    backdrop-filter: blur(15.276px);
+    background: radial-gradient(111.89% 213.6% at 24.99% 43.36%,rgba(243,245,249,.4) 0%,rgba(223,226,255,.2189) 74.98%,rgba(107,122,255,.4) 100%);
+}
+.half .logo-login img {
+    
+}
+.half .logo-login {
+    display: flex; 
+    margin-top: 6vh; 
+    margin-bottom: 12vh
+}
+
+.half .title-login {
+    display: flex;
+    color: #091E42;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 48px;
+    margin-bottom: 0px;
+}
+
+.half .subtitle-login {
+    display: flex;
+    color: #44546F;
+    font-size: 16px;
+    font-weight: 600 ;
+    line-height: 24px;
+    font-style: normal;
+    margin-bottom: 32px;
+    text-align: center;
+}
+.half .form-group .login-label {
+    font-weight: 600;
+    font-size: 16px;
+    color: #091E42;
+    margin-bottom: 6px;
+    line-height: 24px;
+}
+
+.half .form-group input {
+    border-radius: 8px !important;
+    height: 40px !important;
+    border: 1px solid rgba(9, 30, 66, 0.14) !important;
+    box-shadow: none !important;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+
+.half a {
+    color: #888;
+    text-decoration: underline;
+}
+
+.half .btn {
+    height: 54px;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.half .btn-login {
+    background: linear-gradient(90deg, #B511EE 0%, #4C47DF 100%);
+    color: #fff;
+    border-radius: 12px;
+    font-family: 'Mulish', sans-serif;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+    .half .btn-login:focus {
+        outline: 0;
+        -webkit-box-shadow: none !important;
+        box-shadow: none !important;
+    }
+
+.half .btn-support {
+    border-top: 1px solid #DCDFE4;
+    padding-top: 24px;
+    display: flex;
+    position:absolute;
+    bottom: 6px;
+    left: 0;
+    right: 0;
+    
+}
+
+    .half .btn-support:focus {
+        outline: 0;
+        -webkit-box-shadow: none;
+        box-shadow: none;
+    }
+
+.half .forgot-pass {
+    position: relative;
+    top: 2px;
+    font-size: 14px;
+}
+
+.password-toggle-icon {
+    position: absolute;
+    top: 55%;
+    right: 10px;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+    .password-toggle-icon i {
+        font-size: 18px;
+        color: #333; /* Màu sắc của biểu tượng */
+    }
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+.control {
+    display: block;
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+    .control .caption {
+        position: relative;
+        top: .1rem;
+        color: #091E42;
+        font-size: 16px;
+        font-weight: 600;
+        line-height: 24px;
+    }
+
+.forgot-password-text {
+    color: #175CD3;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: underline;
+    margin-top: .3rem;
+    padding: 8px 16px;
+}
+
+.copyright-login {
+    margin-top: 147px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #98A2B3;
+}
+
+.control input {
+    position: absolute;
+    z-index: -1;
+    opacity: 0;
+}
+
+.control__indicator {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 20px;
+    width: 20px;
+    background: #FFF;
+    border: 1px solid #D0D5DD;
+    border-radius: 4px;
+}
+
+.control--radio .control__indicator {
+    border-radius: 50%;
+}
+
+.control:hover input ~ .control__indicator,
+.control input:focus ~ .control__indicator {
+    background: #FFF;
+}
+
+.control input:checked ~ .control__indicator {
+    background: #A531DC;
+}
+
+.control:hover input:not([disabled]):checked ~ .control__indicator,
+.control input:checked:focus ~ .control__indicator {
+    background: #A531DC;
+}
+
+.control input:disabled ~ .control__indicator {
+    background: #e6e6e6;
+    opacity: 0.9;
+    pointer-events: none;
+}
+
+.control__indicator:after {
+    content: "\2714";
+    position: absolute;
+    display: none;
+    font-size: 14px;
+    -webkit-transition: .3s all ease;
+    -o-transition: .3s all ease;
+    transition: .3s all ease;
+}
+
+.control input:checked ~ .control__indicator:after {
+    display: block;
+    color: #fff;
+}
+
+.control--checkbox .control__indicator:after {
+    top: 50%;
+    left: 50%;
+    margin-top: -1px;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+}
+
+.control--checkbox input:disabled ~ .control__indicator:after {
+    border-color: #7b7b7b;
+}
+
+.control--checkbox input:disabled:checked ~ .control__indicator {
+    background-color: #0747A6;
+    opacity: .2;
+}

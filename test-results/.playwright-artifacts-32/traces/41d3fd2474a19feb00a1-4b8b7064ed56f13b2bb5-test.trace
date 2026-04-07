@@ -1,0 +1,49 @@
+{"version":8,"type":"context-options","origin":"testRunner","browserName":"","playwrightVersion":"1.58.2","options":{},"platform":"darwin","wallTime":1775390590265,"monotonicTime":440829197.128,"sdkLanguage":"javascript"}
+{"type":"before","callId":"hook@1","stepId":"hook@1","startTime":440829200.086,"class":"Test","method":"hook","title":"Before Hooks","params":{},"stack":[]}
+{"type":"before","callId":"fixture@27","stepId":"fixture@27","parentId":"hook@1","startTime":440829208.41,"class":"Test","method":"fixture","title":"Fixture \"browser\"","params":{},"stack":[]}
+{"type":"before","callId":"pw:api@28","stepId":"pw:api@28","parentId":"fixture@27","startTime":440829211.674,"class":"Test","method":"pw:api","title":"Launch browser","params":{"handleSIGINT":"false","tracesDir":"/Users/dattd/Documents/Erental_Automation/test-results/.playwright-artifacts-32/traces","headless":"true","ignoreDefaultArgs":"undefined","ignoreAllDefaultArgs":"false","env":"undefined","timeout":"180000"},"stack":[]}
+{"type":"after","callId":"pw:api@28","endTime":440830291.421,"annotations":[]}
+{"type":"after","callId":"fixture@27","endTime":440830291.661,"annotations":[]}
+{"type":"before","callId":"fixture@31","stepId":"fixture@31","parentId":"hook@1","startTime":440830293.037,"class":"Test","method":"fixture","title":"Fixture \"context\"","params":{},"stack":[]}
+{"type":"before","callId":"pw:api@32","stepId":"pw:api@32","parentId":"fixture@31","startTime":440830294.627,"class":"Test","method":"pw:api","title":"Create context","params":{"selectorEngines":"[]","testIdAttributeName":"data-testid","acceptDownloads":"accept","bypassCSP":"false","colorScheme":"light","deviceScaleFactor":"1","hasTouch":"false","ignoreHTTPSErrors":"false","isMobile":"false","javaScriptEnabled":"true","locale":"en-US","offline":"false","userAgent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.7632.6 Safari/537.36","viewport":"Object","baseURL":"https://erental2-dev.epicpartner.vn","serviceWorkers":"allow","noDefaultViewport":"false","extraHTTPHeaders":"undefined","storageState":"undefined","reducedMotion":"undefined","forcedColors":"undefined","contrast":"undefined","clientCertificates":"undefined"},"stack":[]}
+{"type":"after","callId":"pw:api@32","endTime":440830310.533,"annotations":[]}
+{"type":"after","callId":"fixture@31","endTime":440830317.806,"annotations":[]}
+{"type":"before","callId":"fixture@33","stepId":"fixture@33","parentId":"hook@1","startTime":440830318.207,"class":"Test","method":"fixture","title":"Fixture \"page\"","params":{},"stack":[]}
+{"type":"before","callId":"pw:api@34","stepId":"pw:api@34","parentId":"fixture@33","startTime":440830320.002,"class":"Test","method":"pw:api","title":"Create page","params":{},"stack":[]}
+{"type":"after","callId":"pw:api@34","endTime":440830695.328,"annotations":[]}
+{"type":"after","callId":"fixture@33","endTime":440830695.588,"annotations":[]}
+{"type":"after","callId":"hook@1","endTime":440830695.655,"annotations":[]}
+{"type":"before","callId":"pw:api@35","stepId":"pw:api@35","startTime":440830702.115,"class":"Test","method":"pw:api","title":"Navigate to \"/home\"","params":{"url":"https://erental2-dev.epicpartner.vn/home","waitUntil":"load","timeout":"0"},"stack":[{"file":"/Users/dattd/Documents/Erental_Automation/pages/LoginPage.ts","line":21,"column":21,"function":"LoginPage.goto"}]}
+{"type":"after","callId":"pw:api@35","endTime":440839090.62,"annotations":[]}
+{"type":"before","callId":"pw:api@36","stepId":"pw:api@36","startTime":440839092.155,"class":"Test","method":"pw:api","title":"Wait for load state \"load\"","params":{"info":"Object"},"stack":[{"file":"/Users/dattd/Documents/Erental_Automation/pages/LoginPage.ts","line":23,"column":21,"function":"LoginPage.goto"}]}
+{"type":"after","callId":"pw:api@36","endTime":440839092.931,"annotations":[]}
+{"type":"before","callId":"pw:api@37","stepId":"pw:api@37","startTime":440839095.58,"class":"Test","method":"pw:api","title":"Fill \"epic\" locator('input[name=\"username\"]')","params":{"selector":"input[name=\"username\"]","value":"epic","strict":"true","timeout":"0"},"stack":[{"file":"/Users/dattd/Documents/Erental_Automation/pages/LoginPage.ts","line":27,"column":27,"function":"LoginPage.login"}]}
+{"type":"after","callId":"pw:api@37","endTime":440839122.792,"annotations":[]}
+{"type":"before","callId":"pw:api@38","stepId":"pw:api@38","startTime":440839123.916,"class":"Test","method":"pw:api","title":"Fill \"wrong_pass\" locator('input[name=\"password\"]')","params":{"selector":"input[name=\"password\"]","value":"wrong_pass","strict":"true","timeout":"0"},"stack":[{"file":"/Users/dattd/Documents/Erental_Automation/pages/LoginPage.ts","line":28,"column":30,"function":"LoginPage.login"}]}
+{"type":"after","callId":"pw:api@38","endTime":440839157.269,"annotations":[]}
+{"type":"before","callId":"pw:api@39","stepId":"pw:api@39","startTime":440839158.56,"class":"Test","method":"pw:api","title":"Click locator('input[type=\"submit\"]')","params":{"selector":"input[type=\"submit\"]","strict":"true","timeout":"0"},"stack":[{"file":"/Users/dattd/Documents/Erental_Automation/pages/LoginPage.ts","line":29,"column":28,"function":"LoginPage.login"}]}
+{"type":"after","callId":"pw:api@39","endTime":440839305.234,"annotations":[]}
+{"type":"before","callId":"expect@40","stepId":"expect@40","startTime":440839310.501,"class":"Test","method":"expect","title":"Expect \"toBeVisible\"","params":{},"stack":[{"file":"/Users/dattd/Documents/Erental_Automation/tests/login.spec.ts","line":33,"column":62}]}
+{"type":"after","callId":"expect@40","endTime":440839349.068,"annotations":[]}
+{"type":"before","callId":"hook@41","stepId":"hook@41","startTime":440839349.223,"class":"Test","method":"hook","title":"After Hooks","params":{},"stack":[]}
+{"type":"before","callId":"fixture@42","stepId":"fixture@42","parentId":"hook@41","startTime":440839349.592,"class":"Test","method":"fixture","title":"Fixture \"page\"","params":{},"stack":[]}
+{"type":"after","callId":"fixture@42","endTime":440839349.639,"annotations":[]}
+{"type":"before","callId":"fixture@43","stepId":"fixture@43","parentId":"hook@41","startTime":440839349.715,"class":"Test","method":"fixture","title":"Fixture \"context\"","params":{},"stack":[]}
+{"type":"before","callId":"pw:api@44","stepId":"pw:api@44","parentId":"fixture@43","startTime":440839638.379,"class":"Test","method":"pw:api","title":"Close context","params":{"reason":"Test ended."},"stack":[]}
+{"type":"after","callId":"pw:api@44","endTime":440839641.621,"annotations":[]}
+{"type":"after","callId":"fixture@43","endTime":440839641.674,"annotations":[]}
+{"type":"before","callId":"fixture@49","stepId":"fixture@49","parentId":"hook@41","startTime":440839642.28,"class":"Test","method":"fixture","title":"Fixture \"baseURL\"","params":{},"stack":[{"file":"project#chromium","line":1,"column":1}],"group":"configuration"}
+{"type":"after","callId":"fixture@49","endTime":440839642.295,"annotations":[]}
+{"type":"before","callId":"fixture@50","stepId":"fixture@50","parentId":"hook@41","startTime":440839642.36,"class":"Test","method":"fixture","title":"Fixture \"userAgent\"","params":{},"stack":[{"file":"project#chromium","line":1,"column":1}],"group":"configuration"}
+{"type":"after","callId":"fixture@50","endTime":440839642.368,"annotations":[]}
+{"type":"before","callId":"fixture@52","stepId":"fixture@52","parentId":"hook@41","startTime":440839642.5,"class":"Test","method":"fixture","title":"Fixture \"viewport\"","params":{},"stack":[{"file":"project#chromium","line":1,"column":1}],"group":"configuration"}
+{"type":"after","callId":"fixture@52","endTime":440839642.508,"annotations":[]}
+{"type":"before","callId":"fixture@59","stepId":"fixture@59","parentId":"hook@41","startTime":440839642.988,"class":"Test","method":"fixture","title":"Fixture \"isMobile\"","params":{},"stack":[{"file":"project#chromium","line":1,"column":1}],"group":"configuration"}
+{"type":"after","callId":"fixture@59","endTime":440839642.995,"annotations":[]}
+{"type":"before","callId":"fixture@63","stepId":"fixture@63","parentId":"hook@41","startTime":440839643.293,"class":"Test","method":"fixture","title":"Fixture \"hasTouch\"","params":{},"stack":[{"file":"project#chromium","line":1,"column":1}],"group":"configuration"}
+{"type":"after","callId":"fixture@63","endTime":440839643.299,"annotations":[]}
+{"type":"before","callId":"fixture@65","stepId":"fixture@65","parentId":"hook@41","startTime":440839643.536,"class":"Test","method":"fixture","title":"Fixture \"deviceScaleFactor\"","params":{},"stack":[{"file":"project#chromium","line":1,"column":1}],"group":"configuration"}
+{"type":"after","callId":"fixture@65","endTime":440839643.548,"annotations":[]}
+{"type":"after","callId":"hook@41","endTime":440839644.237,"annotations":[]}
+{"type":"before","callId":"attach@4a9035a732d27ec94a425c6d63e8d8eb","stepId":"attach@4a9035a732d27ec94a425c6d63e8d8eb","startTime":440839893.73,"class":"Test","method":"test.attach","title":"Attach \"trace\"","params":{},"stack":[]}
+{"type":"after","callId":"attach@4a9035a732d27ec94a425c6d63e8d8eb","endTime":440839893.846,"attachments":[]}
